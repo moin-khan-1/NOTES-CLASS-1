@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class 1 for JS</title>
+</head>
+<h1>1st Class for Java Script</h1>
+
+<body>
+    <h2>====Class 1====</h2>
+    <h3>==Variables==</h3>
+    <ul>
+        <li>variable names are case sensitive; "a" & "A" is different.</li>
+        <p>Exaple: (fullName) use a camelcase style is best practice, FullName, fullname & Fullname in main har aik alag
+            variable he. </p>
+        <li>Only letters,digits, underscore(-) and $ is allowed. (not even space).</li>
+        <p>Exaple:- (Allowed): Name, Name123, my_Name & Name$. </p>
+        <p>Exaple:- (Not Allowed): My name, Name@. </p>
+        <li>Only a letter, underscore (_) or $ should be 1st characer.</li>
+        <p>Exaple:- (Allowed): _fullName, $fullName. </p>
+        <p>Exaple:- (Not Allowed): 123fullName. </p>
+        <li>Reserved words connot be variable names.</li>
+        <p>Exaple:- (Allowed): Console(C is Capital) bul not best practice. </p>
+        <p>Exaple:- (Not Allowed): console (c is small). </p>
+    </ul>
+    <h3>==let, const & var==</h3>
+    <ul>
+        <li>var:- Variable can be re-declared & updated. A global scope varialbe.</li>
+        <p>Exaple:-
+            var myAge = 26;
+            console.log(myAge);</p>
+
+        <li>let:- Variable cannot be re-declared but can be updated. Ablock scope variable.</li>
+        <p>Exaple:-
+            let fullName = "Moin Khan";
+            console.log(fullName);
+            let a;
+            console.log(a);{
+            let a = 5;
+            console.log(a);
+            }
+        </p>
+
+        <li>const:- Variable connot be re-declared or updated. Ablock scope variable.</li>
+        <p>Exaple:-
+            const PI = 5.1;
+            console.log(PI);
+            {
+            const PI = 5.1;
+            console.log(PI);
+            }
+        </p>
+
+    </ul>
+
+    <script src="second.js"></script>
+</body>
+
+</html>
